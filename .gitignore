@@ -1,0 +1,8 @@
+malaria_cnn.h5
+infected_records.csv
+__pycache__/
+venv/
+*.pyc
+.streamlit/
+*.h5
+*.csv
